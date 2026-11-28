@@ -215,3 +215,4 @@ main { min-width: 0; padding-bottom: 6rem; }
 @media (max-width: 40rem) { .duo { grid-template-columns: 1fr 8rem; } }
 .shot { display: block; width: 100%; height: auto; margin: 1rem 0 .5rem; border-radius: 6px; border: 1px solid var(--rule); }
 .note { font-size: .85rem; font-style: italic; opacity: .8; }
+.video { display: block; width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 6px; margin: 1.25rem 0 .5rem; }
